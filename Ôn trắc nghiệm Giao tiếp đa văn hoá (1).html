@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn trắc nghiệm Giao tiếp đa văn hoá</title>
+<meta name="claude:search" content="Trang ôn tập trắc nghiệm môn Giao tiếp đa văn hoá bằng tiếng Việt. Mỗi câu có 4 đáp án, báo đúng sai ngay và có giải thích. Sau khi làm xong có thể làm lại với câu hỏi và đáp án được đảo thứ tự. Giống một ứng dụng quiz học tập.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--tx:#1f2328;--mu:#6b7280;--bd:#dcdad2;--ac:#2563eb;--ok:#15803d;--okb:#dcfce7;--no:#b91c1c;--nob:#fee2e2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16181c;--card:#1f2228;--tx:#e8e8ea;--mu:#9aa0aa;--bd:#363a43;--ac:#6ea0ff;--ok:#4ade80;--okb:#12301d;--no:#f87171;--nob:#3a1717;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16181c;--card:#1f2228;--tx:#e8e8ea;--mu:#9aa0aa;--bd:#363a43;--ac:#6ea0ff;--ok:#4ade80;--okb:#12301d;--no:#f87171;--nob:#3a1717;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:22px;margin:0 0 4px}
+.mu{color:var(--mu);font-size:14px}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:20px;margin-top:16px}
+.bar{height:6px;background:var(--bd);border-radius:9px;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;background:var(--ac);width:0;transition:width .25s}
+.q{font-size:18px;font-weight:600;margin:12px 0 16px}
+.o{display:flex;gap:10px;width:100%;text-align:left;background:var(--card);color:var(--tx);border:1.5px solid var(--bd);border-radius:10px;padding:12px 14px;margin:8px 0;font:inherit;cursor:pointer}
+.o:hover:not(:disabled){border-color:var(--ac)}
+.o b{flex:none;width:22px;color:var(--mu)}
+.o.ok{border-color:var(--ok);background:var(--okb)}
+.o.no{border-color:var(--no);background:var(--nob)}
+.o:disabled{cursor:default}
+.ex{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--bg);border-left:4px solid var(--ac);font-size:15px}
+.ex strong.g{color:var(--ok)}.ex strong.r{color:var(--no)}
+button.p{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;margin:14px 8px 0 0}
+button.s{background:transparent;color:var(--tx);border:1.5px solid var(--bd);border-radius:10px;padding:10px 18px;font:inherit;cursor:pointer;margin:14px 8px 0 0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.sc{font-size:44px;font-weight:700;margin:6px 0}
+.rv{border-top:1px solid var(--bd);padding:12px 0;font-size:15px}
+.rv p{margin:2px 0}
+select{font:inherit;background:var(--card);color:var(--tx);border:1.5px solid var(--bd);border-radius:8px;padding:6px 8px}
+label{display:block;margin:10px 0}
+.hide{display:none}
+body{background:radial-gradient(circle at 8% 0%,rgba(37,99,235,.22),transparent 42%),radial-gradient(circle at 100% 25%,rgba(236,72,153,.18),transparent 40%),radial-gradient(circle at 30% 100%,rgba(245,158,11,.16),transparent 45%),var(--bg);background-attachment:fixed}
+.hero{position:relative;overflow:hidden;border-radius:18px;padding:22px 20px;background:linear-gradient(120deg,#2563eb,#7c3aed 55%,#ec4899);color:#fff;box-shadow:0 10px 30px rgba(99,70,230,.35)}
+.hero h1{color:#fff;font-size:26px;margin:0 0 6px;position:relative}
+.hero .sub{opacity:.92;font-size:14px;position:relative}
+.fl{position:absolute;font-size:30px;opacity:.5;animation:fl 5s ease-in-out infinite}
+.f1{right:14px;top:10px}.f2{right:70px;bottom:8px;animation-delay:-1.5s}.f3{right:130px;top:14px;animation-delay:-3s}.f4{right:190px;bottom:14px;animation-delay:-2s;font-size:22px}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-10px) rotate(8deg)}}
+.c{box-shadow:0 6px 22px rgba(0,0,0,.07);border-radius:18px}
+.in{animation:in .35s ease both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.bar{height:10px}
+.bar i{background:linear-gradient(90deg,#2563eb,#a855f7,#ec4899);border-radius:9px}
+.o{transition:transform .15s,border-color .15s,box-shadow .15s;align-items:center}
+.o:hover:not(:disabled){transform:translateX(5px);box-shadow:0 4px 14px rgba(37,99,235,.18)}
+.o b{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--bg);color:var(--ac);font-size:14px}
+.o.ok{animation:pop .45s ease}
+.o.ok b{background:var(--ok);color:#fff}
+.o.no{animation:shake .4s}
+.o.no b{background:var(--no);color:#fff}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.04)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.ex{animation:in .3s ease both}
+button.p{background:linear-gradient(120deg,#2563eb,#7c3aed);box-shadow:0 6px 16px rgba(99,70,230,.35);transition:transform .15s,box-shadow .15s}
+button.p:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(99,70,230,.45)}
+button.s{transition:transform .15s,border-color .15s}
+button.s:hover{transform:translateY(-2px);border-color:var(--ac)}
+#go{animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(124,58,237,.5)}50%{box-shadow:0 0 0 10px rgba(124,58,237,0)}}
+.sc{background:linear-gradient(120deg,#2563eb,#ec4899);-webkit-background-clip:text;background-clip:text;color:transparent;animation:pop .6s ease}
+.badge{margin-left:8px;padding:2px 10px;border-radius:99px;background:linear-gradient(120deg,#f59e0b,#ef4444);color:#fff;font-size:13px;font-weight:600}
+.badge:empty{display:none}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="w">
+<div class="hero"><span class="fl f1">🌏</span><span class="fl f2">🤝</span><span class="fl f3">💬</span><span class="fl f4">✨</span><h1>Ôn trắc nghiệm Giao tiếp đa văn hoá</h1>
+<div class="sub">Bài 1 – 7 và đề ôn trắc nghiệm · Chọn đúng để nhận pháo hoa 🎉</div></div><canvas id="fx"></canvas>
+
+<div id="start" class="c">
+  <label>Số câu: <select id="n"><option value="10">10 câu</option><option value="20">20 câu</option><option value="999" selected>Tất cả</option></select></label>
+  <label>Nhóm câu hỏi: <select id="grp"><option value="all">Tất cả</option><option value="gt">Giao tiếp cơ bản và kỹ năng (đề ôn)</option><option value="vh">Văn hoá các nước (Bài 1 – 7)</option></select></label>
+  <p class="mu">Câu hỏi và thứ tự đáp án được đảo ngẫu nhiên mỗi lần làm.</p>
+  <button class="p" id="go">🚀 Bắt đầu</button>
+</div>
+
+<div id="quiz" class="c hide">
+  <div class="row"><span id="pos" class="mu"></span><span><span id="live" class="mu"></span><span id="st" class="badge"></span></span></div>
+  <div class="bar"><i id="pb"></i></div>
+  <div class="q" id="qt"></div>
+  <div id="opts"></div>
+  <div id="ex" class="ex hide"></div>
+  <button class="p hide" id="nx">Câu tiếp</button>
+</div>
+
+<div id="end" class="c hide">
+  <div class="mu">Kết quả</div>
+  <div class="sc" id="sc"></div>
+  <div id="msg"></div>
+  <button class="p" id="again">Làm lại (đảo câu và đáp án)</button>
+  <button class="s" id="wrongonly">Chỉ làm lại câu sai</button>
+  <button class="s" id="home">Về đầu</button>
+  <h3 style="margin-top:24px">Các câu làm sai</h3>
+  <div id="rv"></div>
+</div>
+</div>
+
+<script>
+// g: gt = giao tiếp cơ bản, vh = văn hoá. Mỗi câu: q, o (đáp án ĐÚNG ghi đầu tiên, 3 đáp án sai theo sau), e = giải thích
+var Q=[
+{g:"gt",q:"Khi giao tiếp trực tiếp, kênh nào chiếm vai trò quan trọng nhất để truyền tải thông điệp?",o:["Hình ảnh và cử chỉ","Nội dung thông điệp","Giọng nói","Cả ba kênh quan trọng như nhau"],e:"Trong giao tiếp trực tiếp, hình ảnh và cử chỉ (ngôn ngữ cơ thể) chiếm tỉ trọng lớn nhất, tiếp theo là giọng nói, rồi mới đến nội dung lời nói."},
+{g:"gt",q:"Lắng nghe và nghe thấy là hai khái niệm giống nhau. Đúng hay sai?",o:["Sai","Đúng","Chỉ đúng khi môi trường yên tĩnh","Chỉ đúng khi giao tiếp trực tiếp"],e:"Nghe thấy chỉ là quá trình sinh lý, tiếp nhận âm thanh. Lắng nghe là quá trình có chủ đích: tập trung, hiểu và phản hồi."},
+{g:"gt",q:"Khi giao tiếp xã giao với phụ nữ, ai là người chủ động bắt tay trước?",o:["Phụ nữ","Bạn (nam)","Người lớn tuổi hơn, bất kể giới tính","Người đến sau"],e:"Theo nghi thức xã giao, phụ nữ là người chủ động đưa tay trước."},
+{g:"gt",q:"Kỹ năng giao tiếp tốt quyết định bao nhiêu phần trăm thành công trong công việc và cuộc sống?",o:["85%","20%","50%","70%"],e:"Theo con số thường được trích dẫn, khoảng 85% thành công đến từ kỹ năng giao tiếp và quan hệ, chỉ khoảng 15% từ kiến thức chuyên môn."},
+{g:"gt",q:"Cách tư duy nào luôn giúp bạn thành công hơn trong giao tiếp?",o:["Luôn xem mình học được gì từ người khác và sẽ giao tiếp thế nào để tốt hơn","Hãy đơn giản hoá vấn đề","Xem người khác sai gì để mình tránh","Luôn cho rằng mình đúng"],e:"Tư duy học hỏi và tự cải thiện bản thân giúp giao tiếp tốt lên lâu dài."},
+{g:"gt",q:"Ba bí quyết giúp bạn được người khác yêu mến trong cuộc sống và công việc là gì?",o:["Luôn tươi cười, học cách khen ngợi, lắng nghe","Góp ý thẳng thắn, lắng nghe và tôn trọng","Đặt câu hỏi, giúp đỡ nhiệt tình, phê bình khi có sai sót","Nói nhiều, nói to, thể hiện bản thân"],e:"Mỉm cười, khen ngợi chân thành và lắng nghe là ba điều dễ tạo thiện cảm nhất."},
+{g:"gt",q:"Tư thế ngồi nào thể hiện bạn là người lắng nghe chuyên nghiệp?",o:["Mắt nhìn thẳng, người hướng về phía trước, tay để trên bàn, đầu gật theo lời kể","Mắt nhìn thẳng, lưng tựa ghế, chân vắt chéo","Mắt nhìn thẳng, người ngả về phía trước","Mắt nhìn thẳng, tay để trên bàn"],e:"Đây là đáp án đầy đủ nhất: ánh mắt, tư thế người, tay và cử chỉ gật đầu phản hồi."},
+{g:"gt",q:"Yếu tố nào giúp bạn ghi điểm trong ấn tượng đầu tiên với người giao tiếp?",o:["Dáng điệu, cử chỉ và trang phục","Cách nói chuyện hài hước","Lời chào thân ái","Cách mở đầu câu chuyện"],e:"Ấn tượng đầu tiên chủ yếu dựa vào yếu tố nhìn thấy: dáng điệu, cử chỉ, trang phục."},
+{g:"gt",q:"Kỹ năng lắng nghe hiệu quả giúp bạn điều gì?",o:["Thấu hiểu thông điệp một cách trọn vẹn","Chủ động hơn trong giao tiếp","Khiến người nghe nghĩ rằng bạn hiểu họ","Gây ấn tượng nhờ kiến thức sâu rộng"],e:"Mục đích cốt lõi của lắng nghe là hiểu trọn vẹn thông điệp."},
+{g:"gt",q:"Vì sao việc đưa ra ý kiến phản hồi trong giao tiếp quan trọng?",o:["Cho phép người gửi xác nhận thông điệp rõ hơn","Giúp người nghe chấp thuận hoặc bác bỏ thông điệp","Vì người làm việc với con số cần thông tin chính xác","Để người nói đánh giá người nghe có chú ý không"],e:"Phản hồi giúp người gửi xác nhận người nhận đã hiểu đúng thông điệp chưa."},
+{g:"gt",q:"Giao tiếp không hiệu quả dẫn đến hậu quả chính nào?",o:["Xảy ra hiểu nhầm","Mọi người không lắng nghe nhau","Người nói không đưa ra được chỉ dẫn rõ ràng","Mọi người không làm theo bạn"],e:"Hiểu nhầm là hậu quả trực tiếp và chính của giao tiếp kém."},
+{g:"gt",q:"Để tạo ra một thông điệp hiệu quả, bạn nên làm gì?",o:["Lựa chọn từ phù hợp, dễ hiểu","Dùng biệt ngữ và từ địa phương","Dùng ngôn từ khó hiểu","Dùng tiếng lóng"],e:"Thông điệp hiệu quả cần rõ ràng, đơn giản, phù hợp với người nhận."},
+{g:"gt",q:"Giao tiếp công việc nơi công sở thường KHÔNG sử dụng hình thức nào sau đây?",o:["Giao tiếp bằng fax","Giao tiếp qua email","Giao tiếp điện thoại","Giao tiếp trực tiếp"],e:"Theo đề ôn, fax là hình thức lỗi thời, ít được dùng trong giao tiếp công sở hiện nay."},
+{g:"gt",q:"Vì sao khi giao tiếp bạn nên tập trung vào ngôn ngữ hành vi và biểu hiện của cơ thể?",o:["Cử chỉ và hành vi truyền đạt thông điệp quan trọng","Rất ít thông điệp được truyền đạt qua hành vi","Ngôn ngữ hành vi thường khó hiểu","Chỉ vì nó phụ thuộc vào văn hoá"],e:"Ngôn ngữ cơ thể truyền tải phần lớn thông điệp, nhất là thái độ và cảm xúc."},
+{g:"gt",q:"Giai đoạn giải mã thông điệp diễn ra khi nào?",o:["Khi người nghe lý giải thông tin","Khi bạn diễn đạt suy nghĩ và ý tưởng","Khi thông tin được truyền đi","Khi người nói chuẩn bị nội dung"],e:"Mã hoá là lúc người gửi chuyển ý tưởng thành thông điệp. Giải mã là lúc người nhận lý giải thông điệp."},
+{g:"gt",q:"Hai yếu tố nào ảnh hưởng lớn nhất đến sự sai lệch của thông điệp?",o:["Khác biệt ngôn ngữ, văn hoá và bộ lọc thông tin của người giao tiếp","Tiếng ồn và tâm trạng","Tâm trạng và thiếu tự tin","Tiếng ồn và thiếu tự tin"],e:"Khác biệt ngôn ngữ, văn hoá và bộ lọc thông tin cá nhân làm thông điệp bị hiểu lệch nhiều nhất."},
+{g:"gt",q:"Ba yếu tố quyết định thành công trong giao tiếp là gì?",o:["Thông điệp rõ ràng, lắng nghe hiệu quả, khéo léo xử lý tình huống","Địa vị xã hội, bằng cấp, trình độ","Thông điệp rõ ràng, địa vị xã hội, bằng cấp","Lắng nghe hiệu quả, bằng cấp, địa vị xã hội"],e:"Địa vị và bằng cấp không quyết định bằng chính kỹ năng giao tiếp."},
+{g:"gt",q:"Ba lợi ích của việc áp dụng kỹ năng giao tiếp hiệu quả là gì?",o:["Chỉ dẫn rõ ràng dễ theo dõi, hiểu thông tin quan trọng, lắng nghe hiệu quả","Chỉ dẫn rõ ràng, giao tiếp bằng ngôn ngữ cơ thể, tiết kiệm thời gian","Hiểu thông tin, giao tiếp bằng ngôn ngữ cơ thể, nói được nhiều ngôn ngữ","Lắng nghe hiệu quả, nói nhanh hơn, thuyết phục mọi người"],e:"Đây là ba lợi ích trực tiếp từ kỹ năng giao tiếp hiệu quả theo đề ôn."},
+{g:"vh",q:"\"Hoạt động xác lập, vận hành các mối quan hệ giữa con người với con người nhằm thoả mãn những nhu cầu nhất định\" là khái niệm nào?",o:["Giao tiếp","Đa văn hoá","Toàn cầu hoá","Sốc văn hoá"],e:"Đây là định nghĩa của giao tiếp (Bài 1)."},
+{g:"vh",q:"Thiết lập, phát triển, củng cố mối quan hệ thuộc nhóm chức năng nào của giao tiếp?",o:["Nhóm chức năng tâm lý","Nhóm chức năng xã hội","Chức năng điều khiển","Chức năng thông tin"],e:"Nhóm chức năng xã hội gồm thông tin, điều khiển, phê bình và tự phê bình. Việc xây dựng và củng cố quan hệ thuộc nhóm chức năng tâm lý."},
+{g:"vh",q:"Trường hợp nào là giao tiếp gián tiếp?",o:["Nói chuyện với đồng nghiệp qua Viber","Hai người bạn tán gẫu trực tiếp","Họp mặt đối mặt","Phỏng vấn trực tiếp"],e:"Giao tiếp gián tiếp dùng phương tiện trung gian như điện thoại, email, ứng dụng nhắn tin."},
+{g:"vh",q:"Tình huống nào KHÔNG phải là giao tiếp?",o:["Đứa bé trò chuyện với búp bê","Hai người bạn nói chuyện","Nhân viên gọi điện cho khách","Thầy cô giảng bài cho sinh viên"],e:"Giao tiếp là quan hệ giữa con người với con người. Búp bê không phản hồi nên không phải giao tiếp."},
+{g:"vh",q:"Đàm phán giữa hai hay nhiều phái đoàn là loại giao tiếp nào theo số lượng người tham gia?",o:["Giữa các nhóm","Giữa cá nhân với cá nhân","Giữa cá nhân với nhóm","Giao tiếp không chính thức"],e:"Phái đoàn là nhóm, nên đây là giao tiếp giữa các nhóm."},
+{g:"vh",q:"Các giai đoạn của sốc văn hoá theo đúng thứ tự là gì?",o:["Trăng mật – Sốc văn hoá – Điều chỉnh – Hoà hợp","Sốc văn hoá – Trăng mật – Điều chỉnh – Hoà hợp","Trăng mật – Điều chỉnh – Sốc văn hoá – Hoà hợp","Hoà hợp – Điều chỉnh – Sốc văn hoá – Trăng mật"],e:"Khái niệm sốc văn hoá do Kalvero Oberg đưa ra (1954)."},
+{g:"vh",q:"Khuynh hướng nhận thức, đánh giá các cộng đồng khác theo thước đo của cộng đồng mình gọi là gì?",o:["Chủ nghĩa vị chủng","Chủ nghĩa cá nhân","Toàn cầu hoá","Sốc văn hoá"],e:"Chủ nghĩa vị chủng là một rào cản trong giao tiếp đa văn hoá."},
+{g:"vh",q:"Rào cản quan trọng nhất khi giao tiếp trong môi trường đa văn hoá là gì?",o:["Ngôn ngữ","Phân biệt đối xử","Chủ nghĩa vị chủng","Thiếu kiến thức văn hoá"],e:"Trong các rào cản, ngôn ngữ được xem là quan trọng nhất."},
+{g:"vh",q:"Hình ảnh biểu trưng của ASEAN là gì?",o:["Bó lúa 10 nhánh","Bó lúa 5 nhánh","Mười ngôi sao","Hoa sen mười cánh"],e:"Bó lúa 10 nhánh tượng trưng cho 10 quốc gia thành viên."},
+{g:"vh",q:"Khoanh tay trước ngực khi giao tiếp khiến người đối diện cảm thấy gì?",o:["Bạn bảo thủ, không cởi mở","Bạn rất tự tin","Bạn đang lắng nghe tích cực","Bạn thân thiện"],e:"Trong đàm phán, cử chỉ này có nguy cơ làm thương lượng thất bại."},
+{g:"vh",q:"Đang giao tiếp mà hay nhìn điện thoại hoặc đồng hồ là tín hiệu gì?",o:["Không hứng thú, thiếu lịch sự","Rất bận nhưng tôn trọng","Muốn kéo dài cuộc nói chuyện","Rất tập trung"],e:"Hành động này cho thấy bạn không hứng thú với câu chuyện."},
+{g:"vh",q:"Vùng khoảng cách cá nhân (Personal zone) trong giao tiếp là bao nhiêu?",o:["0,45 – 1,2 m","0 – 0,45 m","1,2 – 3,5 m","Trên 3,5 m"],e:"4 vùng: thân mật 0–0,45 m, cá nhân 0,45–1,2 m, xã hội 1,2–3,5 m, công cộng trên 3,5 m."},
+{g:"vh",q:"Vùng khoảng cách thân mật (Intimate zone) dùng khi tiếp xúc với đối tượng nào?",o:["Cha mẹ, con cái, anh chị em, người yêu","Đồng nghiệp","Khách hàng","Người lạ"],e:"Khoảng cách thân mật là 0 – 0,45 m."},
+{g:"vh",q:"\"Một chào, hai dạ, ba thưa\" nhắc nhở người Việt khi giao tiếp với ai?",o:["Ông bà, thầy cô, người lớn tuổi","Bạn bè cùng trang lứa","Người nước ngoài","Trẻ em"],e:"Câu này thể hiện sự lễ phép với bề trên."},
+{g:"vh",q:"\"Vòng vo tam quốc\", \"miếng trầu là đầu câu chuyện\" phản ánh đặc điểm nào trong giao tiếp của người Việt?",o:["Tế nhị, ý tứ","Thẳng thắn","Nóng vội","Ngắn gọn"],e:"Người Việt thường nói vòng, cân nhắc kỹ trước khi vào đề."},
+{g:"vh",q:"\"Yêu nhau yêu cả đường đi, ghét nhau ghét cả tông ti họ hàng\" nói đến đặc điểm nào?",o:["Lấy tình cảm làm nguyên tắc ứng xử","Trọng danh dự","Đề cao lý trí","Coi trọng pháp luật"],e:"Người Việt ứng xử theo tình cảm hơn là theo lý."},
+{g:"vh",q:"\"Một miếng giữa làng bằng một sàng xó bếp\" thể hiện đặc điểm nào của chủ thể giao tiếp?",o:["Trọng danh dự","Tiết kiệm","Hiếu khách","Trọng tình cảm"],e:"Danh dự gắn với lời nói, tiếng tăm, dễ dẫn đến bệnh sĩ diện."},
+{g:"vh",q:"Cơ sở văn hoá hình thành đặc điểm ngôn ngữ trong giao tiếp của người Việt là gì?",o:["Lúa và nước","Du mục","Thương mại biển","Công nghiệp"],e:"Văn hoá nông nghiệp lúa nước là nền tảng văn hoá của người Việt."},
+{g:"vh",q:"Con vật phổ biến trong món ăn lễ Tạ ơn của Mỹ là gì?",o:["Gà tây","Gà trống","Bò","Cá hồi"],e:"Gà tây nướng là món chính của lễ Tạ ơn."},
+{g:"vh",q:"Lễ Tạ ơn ở Mỹ diễn ra vào thời gian nào?",o:["Thứ Năm lần thứ tư của tháng 11","Thứ Sáu đầu tiên của tháng 12","Ngày 4 tháng 7","Thứ Hai đầu tiên của tháng 10"],e:"Đây là kỳ nghỉ lễ truyền thống của người Mỹ."},
+{g:"vh",q:"Biểu tượng động vật phổ biến của Mỹ là gì?",o:["Đại bàng trắng đầu hói","Gà trống Gô-loa","Hổ Hodori","Sư tử"],e:"Đại bàng đầu trắng là quốc điểu của Mỹ."},
+{g:"vh",q:"Hoa nào được công nhận là biểu tượng chính thức của Mỹ năm 1986?",o:["Hoa hồng","Hoa Iris","Hoa Mugung","Hoa cúc"],e:"Theo State Symbols USA, hoa hồng được công nhận năm 1986."},
+{g:"vh",q:"Hành động nào bị xem là thách thức, tục tĩu trong văn hoá Mỹ?",o:["Giơ ngón giữa","Giơ ngón cái","Vẫy tay chào","Bắt tay chặt"],e:"Giơ ngón giữa là cử chỉ xúc phạm."},
+{g:"vh",q:"Quốc gia nào người dân thường có thói quen gửi tiền típ 10%, 15%, 20%?",o:["Mỹ","Nhật Bản","Hàn Quốc","Trung Quốc"],e:"Tiền típ là nét văn hoá điển hình của Mỹ."},
+{g:"vh",q:"Khi giao tiếp với người Mỹ, chủ đề nào nên tránh?",o:["Chính trị, tôn giáo, tuổi tác, thu nhập","Thời tiết","Thể thao","Sở thích"],e:"Đây là các chủ đề nhạy cảm, riêng tư với người Mỹ."},
+{g:"vh",q:"Sứ giả Việt Nam đầu tiên đặt chân đến nước Mỹ là ai?",o:["Bùi Viện","Trần Trọng Khiêm","Phan Châu Trinh","Nguyễn Trường Tộ"],e:"Trần Trọng Khiêm (Lê Kim) được xem là nhà báo Việt đầu tiên ở Mỹ."},
+{g:"vh",q:"Tổng thống Mỹ đầu tiên đến thăm Việt Nam là ai?",o:["Lyndon B. Johnson","Barack Obama","Bill Clinton","Thomas Jefferson"],e:"Theo tài liệu ôn tập là Lyndon B. Johnson."},
+{g:"vh",q:"Quốc kỳ Pháp có những màu nào?",o:["Xanh dương, trắng, đỏ","Xanh lá, trắng, đỏ","Xanh dương, vàng, đỏ","Đen, trắng, đỏ"],e:"Đỏ và xanh đại diện cho thành phố Paris, màu trắng đại diện cho hoàng gia."},
+{g:"vh",q:"Biểu tượng động vật phổ biến của Pháp là gì?",o:["Gà trống Gô-loa","Đại bàng","Hổ","Sư tử"],e:"Gà trống Gô-loa là biểu tượng của nước Pháp."},
+{g:"vh",q:"Biểu tượng hoa của Pháp là hoa gì?",o:["Hoa Iris (diên vĩ)","Hoa hồng","Hoa Mugung","Hoa anh đào"],e:"Hoa diên vĩ (Iris) là biểu tượng hoa của Pháp."},
+{g:"vh",q:"Nụ hôn má là nét văn hoá chào hỏi đặc trưng của nước nào?",o:["Pháp","Nhật Bản","Hàn Quốc","Trung Quốc"],e:"Người Pháp chào bằng hôn má, còn bắt tay thì nhanh và nhẹ."},
+{g:"vh",q:"Công trình kiến trúc tôn giáo do Pháp xây dựng ở TP.HCM là gì?",o:["Nhà thờ Đức Bà","Chợ Bến Thành","Dinh Độc Lập","Bưu điện thành phố"],e:"Nhà thờ Đức Bà là công trình kiến trúc tôn giáo do người Pháp xây."},
+{g:"vh",q:"Hai tác phẩm kinh điển của Victor Hugo học ở phổ thông là gì?",o:["Những người khốn khổ và Thằng gù nhà thờ Đức Bà Paris","Những người khốn khổ và Bá tước Monte Cristo","Ba chàng lính ngự lâm và Những người khốn khổ","Hoàng tử bé và Thằng gù nhà thờ Đức Bà"],e:"Victor Hugo là tác giả của hai tác phẩm này."},
+{g:"vh",q:"Ở Trung Quốc, quà tặng nào cần tránh?",o:["Đồng hồ, dù, mũ xanh, khăn tay (tất cả)","Chỉ đồng hồ","Chỉ khăn tay","Không có món nào cần tránh"],e:"Các món này gợi ý nghĩa không may mắn trong văn hoá Trung Quốc."},
+{g:"vh",q:"Người Trung Quốc thường khéo léo nói \"Để tôi xem xét\", \"việc này hơi khó\" thay vì từ chối thẳng. Mục đích là gì?",o:["Để người mời thấy mình được tôn trọng","Để trì hoãn vô thời hạn","Vì không biết cách từ chối","Vì ngại giao tiếp"],e:"Tránh làm người mời mất mặt."},
+{g:"vh",q:"Khi chọn quà cho người Nhật nên chọn món nào?",o:["Đũa (vì đôi, cặp)","Bộ quà có số 4 hoặc 9","Dao, kéo","Khăn tay"],e:"Số 4 và 9 là điều kiêng kỵ. Đũa có đôi có cặp nên hợp."},
+{g:"vh",q:"Nguyên tắc nào đúng khi trao – nhận danh thiếp với người Nhật?",o:["Trao và nhận bằng hai tay, nhận xong xem ngay","Nhận bằng tay trái","Nhét vào túi quần ngay","Không cần xem danh thiếp"],e:"Danh thiếp đặt trên bàn suốt cuộc gặp, sau đó cất cẩn thận vào ví, không nhét túi quần."},
+{g:"vh",q:"Vì sao người Nhật chuộng im lặng và nói ít?",o:["Có khuynh hướng nghi ngờ lời nói, im lặng để tránh làm mích lòng người khác","Vì không có hứng thú giao tiếp","Vì ngại tiếng nước ngoài","Vì không có chủ đề để nói"],e:"Người Nhật tin nói ít tốt hơn nói nhiều."},
+{g:"vh",q:"Biểu tượng động vật của Hàn Quốc là gì?",o:["Hổ Hodori","Gà trống Gô-loa","Đại bàng","Hạc"],e:"Quốc hoa của Hàn Quốc là hoa Mugung."},
+{g:"vh",q:"Khi uống rượu với người Hàn Quốc, điều cần tránh là gì?",o:["Tự rót rượu cho mình","Rót rượu cho người lớn tuổi bằng hai tay","Cảm ơn khi được rót","Cúi chào"],e:"Không để miệng chai chạm miệng ly, vì giống việc cúng rượu cho người chết."},
+{g:"vh",q:"Người Hàn Quốc không thích nhận quà nào?",o:["Giày","Hoa quả","Đồ ăn","Sách"],e:"Màu giấy gói may mắn là đỏ và vàng. Mực đỏ chỉ dùng viết tên người chết nên cần tránh."},
+{g:"vh",q:"Khi làm việc với đối tác Ả Rập – Hồi giáo, hành động nào được xem là lịch sự?",o:["Uống hết ít nhất 1 cốc trà hoặc cà phê nếu được mời","Dùng tay trái trao – nhận đồ vật","Hỏi thăm về vợ con","Tặng bia, rượu"],e:"Người Ả Rập không dùng tay trái để lấy thức ăn hay trao nhận đồ, và kiêng rượu bia."},
+{g:"vh",q:"Người Ả Rập đứng hoặc ngồi gần nhau khi nói chuyện nhằm mục đích gì?",o:["Thể hiện sự thân thiện và tin cậy","Tạo áp lực","Vì thiếu không gian","Muốn rút ngắn cuộc trò chuyện"],e:"Khoảng cách gần là biểu hiện thân thiện, không nên bước lùi ra xa."},
+{g:"vh",q:"Quá trình hình thành và phát triển nhóm gồm những giai đoạn nào?",o:["Hình thành, sóng gió, ổn định, thể hiện, kết thúc","Hình thành, ổn định, kết thúc","Sóng gió, ổn định, thể hiện","Hình thành, thể hiện, kết thúc"],e:"Đây là đầy đủ 5 giai đoạn theo tài liệu ôn tập."},
+{g:"vh",q:"Kỹ năng lắng nghe có mấy mức độ, theo thứ tự từ thấp đến cao?",o:["5: Phớt lờ, giả vờ, chọn lọc, tập trung, đồng cảm","3: Phớt lờ, chọn lọc, đồng cảm","4: Phớt lờ, giả vờ, tập trung, đồng cảm","5: Giả vờ, phớt lờ, chọn lọc, đồng cảm, tập trung"],e:"Cao nhất là lắng nghe đồng cảm."},
+{g:"vh",q:"\"Comfort zone\" (vòng tròn an toàn) là gì?",o:["Vùng thoải mái, quen thuộc, nằm trong tầm kiểm soát","Vùng nguy hiểm khi giao tiếp","Khoảng cách xã hội","Giai đoạn sốc văn hoá"],e:"Là trạng thái tâm lý dễ chịu, hiệu suất ổn định, nhưng nếu chỉ quẩn quanh thì khó phát triển."},
+{g:"vh",q:"Nguyên nhân chính gây khó khăn khi làm việc nhóm đa văn hoá là gì?",o:["Rào cản ngôn ngữ, phi ngôn ngữ và khác biệt văn hoá","Thể lực, sức chịu đựng","Kỹ năng chuyên môn","Tiền lương"],e:"Khác biệt văn hoá và ngôn ngữ là nguyên nhân chính."}
+];
+var $=function(i){return document.getElementById(i)};
+var streak=0,cur=[],idx=0,score=0,wrong=[],letters=["A","B","C","D"];
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function show(id){["start","quiz","end"].forEach(function(x){$(x).classList.toggle("hide",x!==id)})}
+function build(list){
+  // đảo câu hỏi và đảo đáp án
+  return sh(list).map(function(q){
+    var opts=sh(q.o.map(function(t,i){return{t:t,c:i===0}}));
+    return{q:q.q,e:q.e,opts:opts,orig:q}
+  });
+}
+function start(list){streak=0;$("st").textContent="";cur=build(list);idx=0;score=0;wrong=[];show("quiz");render()}
+function render(){
+  var q=cur[idx];
+  $("pos").textContent="Câu "+(idx+1)+"/"+cur.length;
+  $("live").textContent="Đúng: "+score;
+  $("pb").style.width=(idx/cur.length*100)+"%";
+  $("qt").textContent=q.q;var qz=$("quiz");qz.classList.remove("in");void qz.offsetWidth;qz.classList.add("in");
+  $("ex").classList.add("hide");$("nx").classList.add("hide");
+  var box=$("opts");box.innerHTML="";
+  q.opts.forEach(function(o,i){
+    var b=document.createElement("button");b.className="o";
+    b.innerHTML="<b>"+letters[i]+"</b><span></span>";
+    b.lastChild.textContent=o.t;
+    b.onclick=function(){answer(i)};
+    box.appendChild(b);
+  });
+}
+function answer(i){
+  var q=cur[idx],bs=$("opts").children,right=q.opts.findIndex(function(o){return o.c});
+  for(var k=0;k<bs.length;k++)bs[k].disabled=true;
+  bs[right].classList.add("ok");
+  var ok=i===right;
+  if(ok){score++;streak++;burst(bs[i])}else{streak=0;bs[i].classList.add("no");wrong.push({q:q,chosen:q.opts[i].t,right:q.opts[right].t,orig:q.orig})}
+  $("st").textContent=streak>=2?"🔥 "+streak+" liên tiếp":"";
+  var ex=$("ex");
+  ex.innerHTML="<strong class='"+(ok?"g":"r")+"'>"+(ok?"Chính xác!":"Chưa đúng.")+"</strong> "+(ok?"":"Đáp án đúng: "+letters[right]+". ")+"<br>";
+  var s=document.createElement("span");s.textContent=q.e;ex.appendChild(s);
+  ex.classList.remove("hide");
+  $("live").textContent="Đúng: "+score;
+  $("nx").textContent=idx===cur.length-1?"Xem kết quả":"Câu tiếp";
+  $("nx").classList.remove("hide");
+}
+$("nx").onclick=function(){idx++;idx>=cur.length?finish():render()};
+function finish(){
+  show("end");if(score/cur.length>=.5)rain();
+  var n=cur.length,p=Math.round(score/n*100);
+  $("sc").textContent=score+"/"+n+" ("+p+"%)";
+  $("msg").textContent=p>=80?"Rất tốt! Bạn nắm khá chắc nội dung.":p>=50?"Khá ổn, hãy xem lại các câu sai bên dưới.":"Cần ôn thêm, hãy đọc kỹ phần giải thích bên dưới rồi làm lại.";
+  $("wrongonly").classList.toggle("hide",wrong.length===0);
+  var rv=$("rv");rv.innerHTML="";
+  if(!wrong.length){rv.textContent="Bạn không sai câu nào.";return}
+  wrong.forEach(function(w){
+    var d=document.createElement("div");d.className="rv";
+    var a=document.createElement("p"),b=document.createElement("p"),c=document.createElement("p"),e=document.createElement("p");
+    a.innerHTML="<b></b>";a.firstChild.textContent=w.q.q;
+    b.textContent="Bạn chọn: "+w.chosen;b.style.color="var(--no)";
+    c.textContent="Đáp án đúng: "+w.right;c.style.color="var(--ok)";
+    e.textContent=w.q.e;e.className="mu";
+    d.appendChild(a);d.appendChild(b);d.appendChild(c);d.appendChild(e);rv.appendChild(d);
+  });
+}
+function pool(){
+  var g=$("grp").value,l=Q.filter(function(q){return g==="all"||q.g===g});
+  return sh(l).slice(0,parseInt($("n").value,10));
+}
+var cv,cx,ps=[],run=false;
+function spawn(x,y,n,sp){var cols=["#f59e0b","#ef4444","#22c55e","#3b82f6","#a855f7","#ec4899"];for(var i=0;i<n;i++)ps.push({x:x,y:y,vx:(Math.random()-.5)*sp,vy:-Math.random()*sp/1.5-2,s:4+Math.random()*5,c:cols[i%6],l:60+Math.random()*40});if(!run){run=true;if(!cv){cv=$("fx");cx=cv.getContext("2d")}cv.width=innerWidth;cv.height=innerHeight;tick()}}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);ps=ps.filter(function(p){p.x+=p.vx;p.y+=p.vy;p.vy+=.18;p.l--;cx.globalAlpha=Math.max(Math.min(p.l/40,1),0);cx.fillStyle=p.c;cx.fillRect(p.x,p.y,p.s,p.s*.6);return p.l>0&&p.y<cv.height});if(ps.length)requestAnimationFrame(tick);else{run=false;cx.clearRect(0,0,cv.width,cv.height)}}
+function burst(el){var r=el.getBoundingClientRect();spawn(r.left+r.width/2,r.top+r.height/2,28,9)}
+function rain(){for(var k=0;k<6;k++)setTimeout(function(){spawn(Math.random()*innerWidth,-10,30,6)},k*180)}
+var last=[];
+$("go").onclick=function(){last=pool();start(last)};
+$("again").onclick=function(){start(last)};
+$("wrongonly").onclick=function(){start(wrong.map(function(w){return w.orig}))};
+$("home").onclick=function(){show("start")};
+</script>
+</body>
+</html>
